@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>DRS Analytics Dashboard | Document Tracking System</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container py-4">
+        
+        <!-- Header -->
+        <div class="text-center mb-5">
+            <h1 class="display-5 fw-bold text-primary">DRS Analytics Dashboard</h1>
+            <p class="lead text-muted">Document Tracking System · Performance & Document Metrics</p>
+            <hr class="w-25 mx-auto">
+        </div>
+
+        <!-- Bootstrap Grid: 3 charts side-by-side on laptop, stacked on mobile -->
+        <div class="row g-4">
+            
+            <!-- Chart 1: Radar Chart - Office Performance Metrics -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card shadow-sm h-100 border-0 rounded-4">
+                    <div class="card-header bg-white border-0 pt-4 pb-0">
+                        <h5 class="card-title text-center fw-semibold">
+                            📊 Office Performance Metrics
+                        </h5>
+                        <p class="text-center text-muted small">Radar Chart · Speed · Accuracy · Turnaround · Volume · Compliance</p>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="radarChart" width="400" height="400" style="max-width: 100%; height: auto;"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chart 2: Polar Area Chart - Document Status by Office -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card shadow-sm h-100 border-0 rounded-4">
+                    <div class="card-header bg-white border-0 pt-4 pb-0">
+                        <h5 class="card-title text-center fw-semibold">
+                            📄 Document Status by Office
+                        </h5>
+                        <p class="text-center text-muted small">Polar Area Chart · Pending documents per office</p>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="polarChart" width="400" height="400" style="max-width: 100%; height: auto;"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chart 3: Stacked Bar Chart - Monthly Document Submissions by Type -->
+            <div class="col-12 col-md-12 col-lg-4">
+                <div class="card shadow-sm h-100 border-0 rounded-4">
+                    <div class="card-header bg-white border-0 pt-4 pb-0">
+                        <h5 class="card-title text-center fw-semibold">
+                            📅 Monthly Submissions by Type
+                        </h5>
+                        <p class="text-center text-muted small">Stacked Bar Chart · Letter · Memo · Request · Report</p>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="stackedBarChart" width="400" height="400" style="max-width: 100%; height: auto;"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center mt-5 pt-3 text-muted border-top">
+            <small>DRS Document Tracking System · Analytics Dashboard · Data represents sample statistics for Q1 2026</small>
+        </footer>
+    </div>
+
+    <!-- Bootstrap JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
